@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EquiMatch - Privacy Policy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --card-border: #30363d;
+            --primary: #10b981;
+            --primary-hover: #059669;
+            --text-primary: #f0f6fc;
+            --text-secondary: #8b949e;
+            --text-muted: #6e7681;
+            --accent-bg: rgba(16, 185, 129, 0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.65;
+            padding: 24px 16px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 32px;
+            padding-top: 16px;
+        }
+
+        .logo-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--accent-bg);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 16px;
+            letter-spacing: 0.5px;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        /* Language Switcher */
+        .lang-switcher-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 28px;
+        }
+
+        .lang-switcher {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            background-color: var(--card-bg);
+            padding: 6px;
+            border-radius: 12px;
+            border: 1px solid var(--card-border);
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-secondary);
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 8px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .lang-btn:hover {
+            color: var(--text-primary);
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        .lang-btn.active {
+            background-color: var(--primary);
+            color: #ffffff;
+        }
+
+        /* Policy Card */
+        .policy-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            padding: 32px 28px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .policy-content {
+            display: none;
+        }
+
+        .policy-content.active {
+            display: block;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .policy-content h2 {
+            font-size: 22px;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+            font-weight: 700;
+        }
+
+        .policy-content .last-updated {
+            color: var(--text-muted);
+            font-size: 13px;
+            margin-bottom: 24px;
+            display: block;
+        }
+
+        .policy-content p {
+            color: var(--text-secondary);
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .policy-content h3 {
+            font-size: 17px;
+            color: var(--primary);
+            margin-top: 28px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .policy-content ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .policy-content li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 10px;
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        .policy-content li::before {
+            content: "•";
+            color: var(--primary);
+            font-weight: bold;
+            font-size: 18px;
+            position: absolute;
+            left: 8px;
+            top: -2px;
+        }
+
+        .policy-content li strong {
+            color: var(--text-primary);
+        }
+
+        .contact-box {
+            background-color: var(--accent-bg);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-top: 24px;
+        }
+
+        .contact-box p {
+            margin: 0;
+            color: var(--text-primary);
+            font-size: 14px;
+        }
+
+        .contact-box a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--text-muted);
+            font-size: 13px;
+            padding-bottom: 20px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 16px 12px;
+            }
+            .policy-card {
+                padding: 24px 18px;
+            }
+            h1 {
+                font-size: 26px;
+            }
+            .lang-btn {
+                padding: 6px 10px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="logo-badge">⚖️ EQUIMATCH</div>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">Informativa sulla Privacy e Protezione dei Dati</p>
+    </header>
+
+    <div class="lang-switcher-container">
+        <div class="lang-switcher">
+            <button class="lang-btn active" onclick="switchLang('it')">🇮🇹 Italiano</button>
+            <button class="lang-btn" onclick="switchLang('en')">🇬🇧 English</button>
+            <button class="lang-btn" onclick="switchLang('es')">🇪🇸 Español</button>
+            <button class="lang-btn" onclick="switchLang('fr')">🇫🇷 Français</button>
+            <button class="lang-btn" onclick="switchLang('de')">🇩🇪 Deutsch</button>
+            <button class="lang-btn" onclick="switchLang('pt')">🇵🇹 Português</button>
+        </div>
+    </div>
+
+    <main class="policy-card">
+        <!-- ITALIANO -->
+        <article id="lang-it" class="policy-content active">
+            <h2>Informativa sulla Privacy</h2>
+            <span class="last-updated">Ultimo aggiornamento: 21 Agosto 2026</span>
+            
+            <p>La presente Privacy Policy descrive le modalità con cui l'applicazione <strong>EquiMatch</strong> ("l'App", "noi") gestisce e protegge le informazioni e i dati personali degli utenti ("tu", "l'Utente").</p>
+
+            <h3>1. Tipologia di Dati Trattati e Archiviazione Locale</h3>
+            <p>EquiMatch è progettata con un approccio incentrato sulla privacy (<strong>Privacy by Design</strong>):</p>
+            <ul>
+                <li><strong>Archiviazione Locale (On-Device):</strong> Tutti i dati inseriti nell'App (nomi dei partecipanti, valutazioni/abilità, squadre, partite e statistiche) vengono memorizzati esclusivamente in locale sul dispositivo dell'Utente tramite database SQLite interno.</li>
+                <li><strong>Nessun Server Centrale di Tracciamento:</strong> L'App non invia né sincronizza automaticamente i tuoi dati su server proprietari di profilazione o tracciamento pubblicitario.</li>
+            </ul>
+
+            <h3>2. Permessi del Dispositivo</h3>
+            <p>Per usufruire di determinate funzionalità opzionali, l'App può richiedere i seguenti permessi:</p>
+            <ul>
+                <li><strong>Fotocamera e Galleria Immagini:</strong> Consentono all'Utente di scattare o scegliere una foto da associare al proprio profilo o alle schede dei giocatori. Le immagini vengono elaborate e salvate esclusivamente in locale sul dispositivo.</li>
+            </ul>
+
+            <h3>3. Backup e Condivisione dei Dati</h3>
+            <p>L'Utente può scegliere in qualunque momento di esportare un file di backup o condividere formazioni/squadre. Tale operazione è interamente gestita e avviata dall'Utente tramite le funzioni di condivisione di sistema del dispositivo.</p>
+
+            <h3>4. Controllo dei Dati e Cancellazione (GDPR)</h3>
+            <ul>
+                <li>L'Utente ha il pieno controllo sui propri dati.</li>
+                <li>Attraverso la schermata <strong>Profilo / Impostazioni</strong> dell'App, è sempre disponibile l'opzione <strong>"Cancella tutti i dati"</strong>, che elimina istantaneamente e in modo irreversibile tutti i dati, le attività, i giocatori e le immagini salvate sul dispositivo.</li>
+                <li>La disinstallazione dell'App comporta la rimozione definitiva di tutti i dati locali.</li>
+            </ul>
+
+            <h3>5. Contatti e Supporto</h3>
+            <div class="contact-box">
+                <p>Per qualsiasi domanda o chiarimento relativo alla privacy in EquiMatch, puoi contattare lo sviluppatore all'indirizzo email: <a href="mailto:rantime.dev@gmail.com">rantime.dev@gmail.com</a></p>
+            </div>
+        </article>
+
+        <!-- ENGLISH -->
+        <article id="lang-en" class="policy-content">
+            <h2>Privacy Policy</h2>
+            <span class="last-updated">Last updated: August 21, 2026</span>
+            
+            <p>This Privacy Policy describes how <strong>EquiMatch</strong> ("the App", "we", "us") handles and protects user ("you") information and personal data.</p>
+
+            <h3>1. Data Processing and Local Storage</h3>
+            <p>EquiMatch is built with a <strong>Privacy by Design</strong> architecture:</p>
+            <ul>
+                <li><strong>Local Storage (On-Device):</strong> All data created within the App (participant names, skills, teams, matches, and statistics) is stored exclusively on your device using a local SQLite database.</li>
+                <li><strong>No Central Tracking Servers:</strong> The App does not send or sync your data to proprietary profiling or advertising tracking servers.</li>
+            </ul>
+
+            <h3>2. Device Permissions</h3>
+            <p>To provide optional features, the App may request the following permissions:</p>
+            <ul>
+                <li><strong>Camera & Photo Gallery:</strong> To allow you to take or select a photo for your profile avatar or player cards. Photos are processed and saved locally on your device only upon your explicit action.</li>
+            </ul>
+
+            <h3>3. Backup and Data Export</h3>
+            <p>You may export your data as a backup file or share team lineups. This action is initiated entirely by you using standard system sharing sheets.</p>
+
+            <h3>4. User Rights and Data Deletion (GDPR)</h3>
+            <ul>
+                <li>You have complete control over your data.</li>
+                <li>The App includes a <strong>"Clear all data"</strong> feature in the Profile/Settings screen that permanently erases all local database records and cached images.</li>
+                <li>Uninstalling the App also permanently removes all local data.</li>
+            </ul>
+
+            <h3>5. Contact Us</h3>
+            <div class="contact-box">
+                <p>If you have any questions regarding this Privacy Policy, please contact: <a href="mailto:rantime.dev@gmail.com">rantime.dev@gmail.com</a></p>
+            </div>
+        </article>
+
+        <!-- ESPAÑOL -->
+        <article id="lang-es" class="policy-content">
+            <h2>Política de Privacidad</h2>
+            <span class="last-updated">Última actualización: 21 de agosto de 2026</span>
+            
+            <p>Esta Política de Privacidad describe cómo <strong>EquiMatch</strong> ("la App", "nosotros") recopila, utiliza y protege la información del usuario ("tú").</p>
+
+            <h3>1. Almacenamiento Local y Privacidad</h3>
+            <ul>
+                <li><strong>Almacenamiento Local:</strong> Todos los datos (jugadores, habilidades, equipos, partidos y estadísticas) se guardan exclusivamente en tu dispositivo mediante una base de datos local SQLite.</li>
+                <li><strong>Sin Rastreo:</strong> No enviamos datos a servidores externos con fines publicitarios o de elaboración de perfiles.</li>
+            </ul>
+
+            <h3>2. Permisos del Dispositivo</h3>
+            <ul>
+                <li><strong>Cámara y Galería:</strong> Utilizados únicamente para tomar o elegir fotos de perfil o fichas de jugadores, procesadas 100% en local.</li>
+            </ul>
+
+            <h3>3. Eliminación de Datos (RGPD)</h3>
+            <p>Puedes utilizar la opción <strong>"Borrar todos los datos"</strong> en el perfil para eliminar de forma inmediata y definitiva todos los registros locales.</p>
+
+            <h3>4. Contacto</h3>
+            <div class="contact-box">
+                <p>Contacto de soporte: <a href="mailto:rantime.dev@gmail.com">rantime.dev@gmail.com</a></p>
+            </div>
+        </article>
+
+        <!-- FRANÇAIS -->
+        <article id="lang-fr" class="policy-content">
+            <h2>Politique de Confidentialité</h2>
+            <span class="last-updated">Dernière mise à jour : 21 août 2026</span>
+            
+            <p>Cette Politique de Confidentialité décrit la manière dont <strong>EquiMatch</strong> ("l'Application", "nous") traite et protège vos données.</p>
+
+            <h3>1. Stockage Local et Confidentialité</h3>
+            <ul>
+                <li><strong>Stockage Local :</strong> Toutes les données (joueurs, équipes, matchs, statistiques) sont conservées exclusivement sur votre appareil dans une base de données SQLite locale.</li>
+                <li><strong>Aucun Pistage :</strong> Aucune donnée n'est transmise à des tiers à des fins publicitaires.</li>
+            </ul>
+
+            <h3>2. Autorisations</h3>
+            <ul>
+                <li><strong>Appareil photo et Galerie :</strong> Nécessaires uniquement pour les photos de profil et des joueurs.</li>
+            </ul>
+
+            <h3>3. Suppression des Données (RGPD)</h3>
+            <p>L'option <strong>"Effacer toutes les données"</strong> dans l'écran Profil supprime définitivement toutes vos données locales.</p>
+
+            <h3>4. Contact</h3>
+            <div class="contact-box">
+                <p>Email de support : <a href="mailto:rantime.dev@gmail.com">rantime.dev@gmail.com</a></p>
+            </div>
+        </article>
+
+        <!-- DEUTSCH -->
+        <article id="lang-de" class="policy-content">
+            <h2>Datenschutzerklärung</h2>
+            <span class="last-updated">Zuletzt aktualisiert: 21. August 2026</span>
+            
+            <p>Diese Datenschutzerklärung beschreibt, wie <strong>EquiMatch</strong> ("die App", "wir") mit Ihren Daten umgeht.</p>
+
+            <h3>1. Lokale Speicherung</h3>
+            <ul>
+                <li><strong>On-Device:</strong> Alle Daten (Spieler, Teams, Spiele, Statistiken) werden ausschließlich lokal auf Ihrem Gerät in einer SQLite-Datenbank gespeichert.</li>
+                <li><strong>Keine Tracking-Server:</strong> Es werden keine Daten an externe Server übertragen.</li>
+            </ul>
+
+            <h3>2. Berechtigungen & Löschung</h3>
+            <p>Über <strong>"Alle Daten löschen"</strong> im Profil können Sie jederzeit alle lokalen Daten unwiderruflich entfernen.</p>
+
+            <h3>3. Kontakt</h3>
+            <div class="contact-box">
+                <p>Support-E-Mail: <a href="mailto:rantime.dev@gmail.com">rantime.dev@gmail.com</a></p>
+            </div>
+        </article>
+
+        <!-- PORTUGUÊS -->
+        <article id="lang-pt" class="policy-content">
+            <h2>Política de Privacidade</h2>
+            <span class="last-updated">Última atualização: 21 de agosto de 2026</span>
+            
+            <p>Esta Política de Privacidade descreve como o <strong>EquiMatch</strong> protege suas informações.</p>
+
+            <h3>1. Armazenamento Local</h3>
+            <ul>
+                <li><strong>No Dispositivo:</strong> Todos os dados (jogadores, equipas, partidas, estatísticas) são salvos exclusivamente no banco de dados SQLite local.</li>
+                <li><strong>Sem Rastreamento:</strong> Não compartilhamos dados com terceiros para anúncios.</li>
+            </ul>
+
+            <h3>2. Exclusão de Dados</h3>
+            <p>Você pode usar a função <strong>"Limpar todos os dados"</strong> no perfil para apagar permanentemente seus registros.</p>
+
+            <h3>3. Contato</h3>
+            <div class="contact-box">
+                <p>Email de suporte: <a href="mailto:rantime.dev@gmail.com">rantime.dev@gmail.com</a></p>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EquiMatch. Tutti i diritti riservati.</p>
+    </footer>
+</div>
+
+<script>
+    function switchLang(lang) {
+        // Hide all contents
+        document.querySelectorAll('.policy-content').forEach(el => el.classList.remove('active'));
+        // Deactivate all buttons
+        document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+        
+        // Show selected content
+        const targetContent = document.getElementById('lang-' + lang);
+        if (targetContent) {
+            targetContent.classList.add('active');
+        }
+        
+        // Activate clicked button
+        event.currentTarget.classList.add('active');
+    }
+</script>
+
+</body>
+</html>
